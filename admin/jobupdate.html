@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style/styles.css">
+     <script src="https://kit.fontawesome.com/e970c63f67.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+ <div class="sidebar">
+    <div class="profile-pic">
+  <img src="../images/portrait-expressive-young-man-wearing-formal-suit_273609-6942.avif" alt="Admin Photo" />
+</div>
+
+ <div class="admin-info">
+      <h3>Janet Roseline</h3>
+      <span class="status">🟢 Online</span>
+    </div>
+
+    <div class="section-box">
+  <h2>General</h2>
+</div>
+
+
+<div class="dashboard-content">
+  <ul>
+     <li><i class="fa-solid fa-house"></i> <a href="../admin/admindashboard.html">Dashboard</a></li>
+    <li>
+      <i class="fa-solid fa-clipboard-user"></i>
+      <a href="#" class="dropdown-toggle">Staff <i class="fa-solid fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="../admin/addstaff.html">Add Staff</a></li>
+        <li><a href="../admin/viewstaff.html">View Staff</a></li>
+        <li><a href="../admin/updatestaff.html">Update Staff</a></li>
+      </ul>
+    </li>
+    <li>
+      <i class="fa-solid fa-school"></i>
+      <a href="#" class="dropdown-toggle">School <i class="fa-solid fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="../admin/schooladding.html">Add School</a></li>
+        <li><a href="../admin/schoolview.html">View School</a></li>
+        <li><a href="../admin/schoolupdate.html">Update School</a></li>
+      </ul>
+    </li>
+    <li>
+      <i class="fa-solid fa-image-portrait"></i>
+      <a href="#" class="dropdown-toggle">Job <i class="fa-solid fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="../admin/jobadding.html">Add Job</a></li>
+        <li><a href="../admin/jobview.html">View Job</a></li>
+        <li><a href="../admin/jobupdate.html">Update Job</a></li>
+      </ul>
+    </li>
+      <li><i class="fa-solid fa-gear"></i><a href="../admin/settings.html">Setting</a></li>
+    <li><i class="fa-solid fa-star"></i><a href="../admin/review.html">Review</a></li>
+  </ul>
+</div>
+  </div>
+  <section id="dashboard">
+  <div class="content">
+    <i class="fa-solid fa-bars"></i>
+    <img src="../images/logo2-removebg-preview.png" alt="picture">
+
+      <div class="icons">
+      <i class="fa-regular fa-bell"></i></i>
+      <i class="fa-solid fa-circle-question"></i>
+      <i class="fa-regular fa-envelope"></i>
+    </div>
+
+  </div>
+
+  <div class="menu">
+  <h1>Update Job</h1>
+  </div>
+
+
+ <div class="form-container">
+      <div class="form-div">
+
+        <label>Job Logo:</label>
+        <input type="file" id="Job-logo" name="Job-logo">
+
+        <label>Job Title: <span>*</span></label>
+        <input type="text" class="input-field" id="Job-Title" placeholder="Job-Title" required />
+
+        <label>Job Salary: <span>*</span></label>
+        <input type="text" class="input-field" id="Job-Salary" placeholder="Job-Salary" required />
+
+        
+        <label>Job Type: <span>*</span></label>
+        <select class="input-field select-field" title="Select Role">
+          <option value="">SELECT JOB</option>
+          <option value="Data Scientist">Data Scientist</option>
+          <option value="Software Engineering">Software Engineering</option>
+           <option value="Cyber Security">Cyber Security</option>
+          <option value="Computer Scientist">Computer Scientist</option>
+           <option value="Human Resources">Human Resources</option>
+          <option value="Information Communcation Technology">Information Communcation Technology</option>
+        </select>
+
+       <label>Job Duration: <span>*</span></label>
+        <input type="text" class="input-field" id="Job-Duration" placeholder="Job-Duration" required />
+
+        <label>Job Description: <span>*</span></label>
+        <textarea class="input-field" id="Job-Description" rows="50" required></textarea>
+
+         <label>Company Name: <span>*</span></label>
+        <input type="text" class="input-field" id="Company-Name" placeholder="Company-Name" required />
+
+        <label>Company Address: <span>*</span></label>
+        <input type="text" class="input-field" id="Company-Address" placeholder="Company-Address" required />
+
+        <label>Job Status: <span>*</span></label>
+        <select class="input-field select-field" title="Select Role">
+          <option value="">SELECT STATUS</option>
+          <option value="ACTIVE">ACTIVE</option>
+          <option value="SUSPEND">SUSPEND</option>
+        </select>
+
+        <button type="submit" class="btn">Update</button>
+
+
+
+<!-- <div class="job-update">
+  <form>
+    <label for="name">Job Title:</label>
+    <input type="text" id="Job Title" name="Job Title" required><br><br>
+    <label for="Salary">Salary:</label>
+    <input type="Salary" id="Salary" name="Salary" required><br><br>
+     <label for="job-type">Job Type:</label>
+        <select id="job-type" name="job-type">
+            <option value="full-time" [selected]>Full Time</option>
+            <option value="part-time">Part Time</option>
+        </select><br><br>
+     <label for="Company Name">Company Name:</label>
+    <input type="text" id="Company Name" name="Company Name" required><br><br>
+     <label for="Location">Location:</label>
+    <input type="text" id="Location" name="Location" required><br><br>
+    <input type="submit" value="Update Job">
+  </form>
+</div>
+
+ -->
+
+
+</section>
+</body>
+</html>
+
+
+
+

@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../style/styles.css">
+     <script src="https://kit.fontawesome.com/e970c63f67.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+ <div class="sidebar">
+    <div class="profile-pic">
+  <img src="../images/portrait-expressive-young-man-wearing-formal-suit_273609-6942.avif" alt="Admin Photo" />
+</div>
+
+ <div class="admin-info">
+      <h3>Janet Roseline</h3>
+      <span class="status">🟢 Online</span>
+    </div>
+
+    <div class="section-box">
+  <h2>General</h2>
+</div>
+
+
+<div class="dashboard-content">
+  <ul>
+     <li><i class="fa-solid fa-house"></i> <a href="../admin/admindashboard.html">Dashboard</a></li>
+    <li>
+      <i class="fa-solid fa-clipboard-user"></i>
+      <a href="#" class="dropdown-toggle">Staff <i class="fa-solid fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="../admin/addstaff.html">Add Staff</a></li>
+        <li><a href="../admin/viewstaff.html">View Staff</a></li>
+        <li><a href="../admin/updatestaff.html">Update Staff</a></li>
+      </ul>
+    </li>
+    <li>
+      <i class="fa-solid fa-school"></i>
+      <a href="#" class="dropdown-toggle">School <i class="fa-solid fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="../admin/schooladding.html">Add School</a></li>
+        <li><a href="../admin/schoolview.html">View School</a></li>
+        <li><a href="../admin/schoolupdate.html">Update School</a></li>
+      </ul>
+    </li>
+    <li>
+      <i class="fa-solid fa-image-portrait"></i>
+      <a href="#" class="dropdown-toggle">Job <i class="fa-solid fa-caret-down"></i></a>
+      <ul class="dropdown-menu">
+        <li><a href="../admin/jobadding.html">Add Job</a></li>
+        <li><a href="../admin/jobview.html">View Job</a></li>
+        <li><a href="../admin/jobupdate.html">Update Job</a></li>
+      </ul>
+    </li>
+      <li><i class="fa-solid fa-gear"></i><a href="../admin/settings.html">Setting</a></li>
+    <li><i class="fa-solid fa-star"></i><a href="../admin/review.html">Review</a></li>
+  </ul>
+</div>
+  </div>
+  <section id="dashboard">
+  <div class="content">
+    <i class="fa-solid fa-bars"></i>
+    <img src="../images/logo2-removebg-preview.png" alt="picture">
+
+      <div class="icons">
+      <i class="fa-regular fa-bell"></i></i>
+      <i class="fa-solid fa-circle-question"></i>
+      <i class="fa-regular fa-envelope"></i>
+    </div>
+
+  </div>
+
+  <div class="menu">
+  <h1>Setting</h1>
+  </div>
+<div class="settings-container">
+    <h1>Admin Settings</h1>
+    <form>
+        <div class="setting-group">
+            <label for="admin-username">Admin Username:</label>
+            <input type="text" id="admin-username" name="admin-username" value="AdminUser">
+        </div>
+        <div class="setting-group">
+            <label for="admin-email">Admin Email:</label>
+            <input type="email" id="admin-email" name="admin-email" value="admin@example.com">
+        </div>
+        <div class="setting-group">
+            <label for="admin-password">Admin Password:</label>
+            <input type="password" id="admin-password" name="admin-password" value="********">
+        </div>
+        <div class="setting-group">
+            <label for="user-management">User Management:</label>
+            <select id="user-management" name="user-management">
+                <option value="enabled">Enabled</option>
+                <option value="disabled">Disabled</option>
+            </select>
+        </div>
+        <button type="submit">Save Changes</button>
+</form>
+</div>
+
+
+
+</section>
+</body>
+</html>

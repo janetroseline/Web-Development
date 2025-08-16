@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="../style/styles.css">
+  <script src="https://kit.fontawesome.com/e970c63f67.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <div class="sidebar">
+    <div class="profile-pic">
+      <img src="../images/portrait-expressive-young-man-wearing-formal-suit_273609-6942.avif" alt="Admin Photo" />
+    </div>
+
+    <div class="admin-info">
+      <h3>Janet Roseline</h3>
+      <span class="status">🟢 Online</span>
+    </div>
+
+    <div class="section-box">
+      <h2>General</h2>
+    </div>
+
+
+    <div class="dashboard-content">
+      <ul>
+        <li><i class="fa-solid fa-house"></i> <a href="../admin/admindashboard.html">Dashboard</a></li>
+        <li>
+          <i class="fa-solid fa-clipboard-user"></i>
+          <a href="#" class="dropdown-toggle">Staff <i class="fa-solid fa-caret-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="../admin/addstaff.html">Add Staff</a></li>
+            <li><a href="../admin/viewstaff.html">View Staff</a></li>
+            <li><a href="../admin/updatestaff.html">Update Staff</a></li>
+          </ul>
+        </li>
+        <li>
+          <i class="fa-solid fa-school"></i>
+          <a href="#" class="dropdown-toggle">School <i class="fa-solid fa-caret-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="../admin/schooladding.html">Add School</a></li>
+            <li><a href="../admin/schoolview.html">View School</a></li>
+            <li><a href="../admin/schoolupdate.html">Update School</a></li>
+          </ul>
+        </li>
+        <li>
+          <i class="fa-solid fa-image-portrait"></i>
+          <a href="#" class="dropdown-toggle">Job <i class="fa-solid fa-caret-down"></i></a>
+          <ul class="dropdown-menu">
+            <li><a href="../admin/jobadding.html">Add Job</a></li>
+            <li><a href="../admin/jobview.html">View Job</a></li>
+            <li><a href="../admin/jobupdate.html">Update Job</a></li>
+          </ul>
+        </li>
+        <li><i class="fa-solid fa-gear"></i><a href="../admin/settings.html">Setting</a></li>
+        <li><i class="fa-solid fa-star"></i><a href="../admin/review.html">Review</a></li>
+      </ul>
+    </div>
+  </div>
+  <section id="dashboard">
+    <div class="content">
+      <i class="fa-solid fa-bars"></i>
+      <img src="../images/logo2-removebg-preview.png" alt="picture">
+
+      <div class="icons">
+        <i class="fa-regular fa-bell"></i></i>
+        <i class="fa-solid fa-circle-question"></i>
+        <i class="fa-regular fa-envelope"></i>
+      </div>
+
+    </div>
+
+    <div class="menu">
+      <h1>Staff</h1>
+    </div>
+
+    <div class="form-container">
+      <div class="form-div">
+        <h2>Add New Staff</h2>
+
+        <label for="name">Full Name: <span>*</span></label>
+        <input type="text" class="input-field" placeholder="Full Name" required />
+
+        <label for="name">Email Addres: <span>*</span></label>
+        <input type="email" class="input-field" placeholder="Email Addres" required />
+
+        <label for="name">Select Role: <span>*</span></label>
+        <select class="input-field select-field" title="Select Role">
+          <option value="ADMIN">ADMIN</option>
+          <option value="STAFF">STAFF</option>
+        </select>
+
+        <label for="name">Select Status: <span>*</span></label>
+        <select class="input-field select-field" title="Select Role">
+          <option value="">SELECT STATUS</option>
+          <option value="ACTIVE">ACTIVE</option>
+          <option value="SUSPEND">SUSPEND</option>
+        </select>
+
+        <button type="submit" class="btn">Submit</button>
+
+        <!-- <div class="success-message">
+          <h2>Staff Member Added Successfully!</h2>
+          <p>The staff member has been added to the database.</p>
+          <p>You can now view the updated staff list <a href="staff-list.html"></a>.</p>
+        </div> -->
+      </div>
+    </div>
+
+  </section>
+
+
+</body>
+
+</html>
